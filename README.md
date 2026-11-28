@@ -1,7 +1,8 @@
 # DealBeacon — Black Friday 2026 deals, checked today
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Black%20Friday%20bounty-7c3aed)](https://make.fun/c/black-friday-deal-finder-01)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/kawaka9099-hash/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/kawaka9099-hash/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
 
 A deal finder for Black Friday and Cyber Monday 2026. **49 real deals** across
 8 categories and 6 stores — Amazon, Best Buy, Walmart, Target, Kohl's and
